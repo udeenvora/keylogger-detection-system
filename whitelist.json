@@ -1,0 +1,20 @@
+{
+    "by_hash": {},
+    "by_path": [
+        "C:\\Windows\\explorer.exe",
+        "C:\\Windows\\System32\\svchost.exe",
+        "C:\\Windows\\System32\\dwm.exe",
+        "C:\\Windows\\System32\\conhost.exe",
+        "C:\\Windows\\System32\\taskhostw.exe"
+    ],
+    "by_name": [
+        "explorer.exe",
+        "svchost.exe",
+        "dwm.exe"
+    ],
+    "by_publisher": [
+        "Microsoft Corporation",
+        "Microsoft Windows",
+        "Microsoft Windows Publisher"
+    ]
+}
