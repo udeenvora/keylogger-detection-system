@@ -16,7 +16,7 @@ This application detects keylogger and malware behavior using artificial intelli
 3. Create and activate virtual environment
 4. Install dependencies:
    pip install -r requirements.txt
-5. Run application:
+5. Run application: 
    python app.py
 
 ## Notes
